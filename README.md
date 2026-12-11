@@ -35,8 +35,6 @@ The lab reports for the three milestones are in [`docs/`](docs):
 2. [Normalized relational schema](docs/milestone2-normalized-schema.pdf) (up to 3NF)
 3. [SQL implementation](docs/milestone3-sql-implementation.pdf) (physical schema, queries)
 
-(I removed the cover pages from the PDFs because they have student IDs on them.)
-
 ## Tech
 Laravel 10, PHP 8.1+, MySQL / MariaDB, Blade templates with Bootstrap 5.
 
