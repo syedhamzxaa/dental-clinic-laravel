@@ -59,10 +59,9 @@ class InvoiceController extends Controller
         'Appointment_ID' => $request->Appointment_ID,
         'Total_Amt'      => $request->Total_Amt,
         'Status'         => $request->Status,
-        // Ensure your Invoice model has these fields in $fillable
     ]);
 
-    // 4. Redirect immediately. No need to fetch all invoices here.
+    // go straight to the new invoice
     return redirect()->route('invoices.show', $invoice->Invoice_ID)
                      ->with('success', 'Invoice created successfully.');
 }

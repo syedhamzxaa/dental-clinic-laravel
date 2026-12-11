@@ -9,7 +9,6 @@ class Reminder extends Model
     protected $table      = 'reminders';
     protected $primaryKey = 'Reminder_ID';
 
-    // FIX: Added status and all columns to fillable
     protected $fillable = [
         'Appointment_ID',
         'Reminder_Type',

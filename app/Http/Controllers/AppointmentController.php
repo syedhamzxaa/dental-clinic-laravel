@@ -32,7 +32,7 @@ class AppointmentController extends Controller
 
 public function getSlots($dentistId)
 {
-    // Ensure this matches your table structure exactly
+    // free slots for this dentist from today onwards
     $slots = \App\Models\AvailabilitySlot::where('Dentist_ID', $dentistId)
                 ->where('Is_Booked', 0)
                 ->where('Work_Date', '>=', now()->toDateString())

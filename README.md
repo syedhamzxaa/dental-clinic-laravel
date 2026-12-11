@@ -69,4 +69,4 @@ The seeder creates a few accounts. All of them have the password `pass123`.
 ## Notes
 - Only meant as a university project, not for real patient data. The demo password is public, so don't deploy it as it is.
 - `.env` is not in the repo, you need to create your own from `.env.example`.
-- I haven't written many tests (`tests/` is mostly the Laravel default).
+- Tests: `tests/` only has the default Laravel examples, there are no project tests yet.

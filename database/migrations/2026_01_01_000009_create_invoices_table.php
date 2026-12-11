@@ -22,7 +22,6 @@ return new class extends Migration
         $table->enum('Status', ['Unpaid', 'Paid', 'Partial'])->default('Unpaid');
         $table->timestamps();
 
-        // Paste the foreign key code here
         $table->foreign('Appointment_ID')
               ->references('Appointment_ID')->on('appointments')
               ->onDelete('restrict')->onUpdate('cascade');

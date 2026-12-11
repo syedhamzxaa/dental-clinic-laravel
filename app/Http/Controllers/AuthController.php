@@ -62,7 +62,7 @@ class AuthController extends Controller
             'Emergency_Contact' => 'required_if:role,Patient|nullable|string|max:150',
             'License_Number' => 'required_if:staff_type,Dentist',
             'Specialization' => 'required_if:staff_type,Dentist',
-            // FIX: Shift_Type must match the ENUM values in the database
+            // Shift_Type has to match the ENUM values in the database
             'Shift_Type'     => 'required_if:staff_type,Admin|nullable|in:Morning,Evening,Night',
             'Job_Title'      => 'nullable|string|max:100',
         ], [

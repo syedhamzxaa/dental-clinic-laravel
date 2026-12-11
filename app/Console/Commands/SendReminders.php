@@ -39,7 +39,7 @@ class SendReminders extends Command
         }
 
         foreach ($dueReminders as $reminder) {
-            // Add your logic to send SMS or Email here
+            // no real SMS/email gateway is connected, so this only logs the reminder
             $this->info("Sending reminder for Appointment ID: " . $reminder->Appointment_ID);
 
             // Update status

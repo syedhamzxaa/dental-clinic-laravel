@@ -18,8 +18,7 @@ return new class extends Migration
             $table->id('User_ID');
             $table->string('Username', 50)->unique();
             $table->string('Password_Hash');
-            // In your database/migrations/xxxx_create_users_table.php
-$table->enum('Role', ['Patient', 'Staff', 'Admin']);
+            $table->enum('Role', ['Patient', 'Staff', 'Admin']);
             $table->rememberToken();
             $table->timestamps();
         });

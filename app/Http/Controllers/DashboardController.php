@@ -128,11 +128,9 @@ class DashboardController extends Controller
         ]);
     }
 
-    // Inside DashboardController.php, adminDashboard method:
-// In your adminDashboard method:
-protected function adminDashboard($user)
+    protected function adminDashboard($user)
 {
-    // Eager load relationships so $appointment->patient works in your View
+    // eager load the relations used in the view
     $todayAppointments = Appointment::with(['patient', 'dentist.staff'])
         ->whereDate('Appt_Date', today())
         ->get();
